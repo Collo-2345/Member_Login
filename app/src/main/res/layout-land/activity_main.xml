@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:orientation="vertical">
+
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/member"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-condensed"
+        android:textStyle="bold"/>
+
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_width="460dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="22dp"
+        android:layout_marginStart="80dp"
+        android:hint="@string/username"
+        android:padding="10dp"
+        android:textColorHint="@color/lightwhite"
+        android:drawableStart="@drawable/person"
+        android:drawablePadding="10dp"
+        android:inputType="text"
+        android:textSize="18sp"
+        android:background="@drawable/input_border"
+        android:fontFamily="sans-serif-condensed"
+        />
+
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="460dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="80dp"
+        android:hint="@string/password"
+        android:padding="10dp"
+        android:textColorHint="@color/lightwhite"
+        android:drawableStart="@drawable/lock"
+        android:drawablePadding="10dp"
+        android:inputType="textPassword"
+        android:textSize="18sp"
+        android:background="@drawable/input_border"
+        android:fontFamily="sans-serif-condensed"
+        />
+
+    <LinearLayout
+        android:layout_width="460dp"
+        android:layout_height="40dp"
+        android:orientation="horizontal"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="4dp"
+        android:padding="4dp">
+
+
+        <CheckBox
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/checkbox"
+            android:textSize="16sp"
+            android:checked="true"
+            android:padding="4dp"
+            android:buttonTint="@color/orange"
+            android:textColor="@color/lightwhite"
+            android:fontFamily="sans-serif-condensed"
+            />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/forgot"
+            android:layout_gravity="center_horizontal"
+            android:textSize="16sp"
+            android:fontFamily="sans-serif-condensed"
+            android:textStyle="italic"
+            android:paddingStart="202dp"
+            android:paddingEnd="2dp"
+            android:textColor="@color/lightwhite"
+            android:paddingTop="6dp"
+
+            />
+
+
+    </LinearLayout>
+
+    <Button
+        android:layout_width="460dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="80dp"
+        android:text="@string/button"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/button_bg"
+        />
+</LinearLayout>
